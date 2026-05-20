@@ -4,7 +4,8 @@ import { MapPin, Bed, Bath, Square } from 'lucide-react';
 export function FeaturedProperties() {
   const properties = [
     {
-      image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBob3VzZXxlbnwxfHx8fDE3Mzc5MzYwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
+      image: 'https://ssl.cdn-redfin.com/photo/176/islphoto/707/genIslnoResize.10221707_1_0.webp',
+      // image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBob3VzZXxlbnwxfHx8fDE3Mzc5MzYwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
       title: 'Modern Family Home',
       location: 'Memphis, TN',
       price: '$425,000',
@@ -13,7 +14,8 @@ export function FeaturedProperties() {
       sqft: '2,500',
     },
     {
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob3VzZXxlbnwxfHx8fDE3Mzc5MzYwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
+      image: 'https://photos.prod.cirrussystem.net/778/9f3259533161cfe3c5dd38c0f024e7cd/3461311344.jpeg?d=s',
+      // image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob3VzZXxlbnwxfHx8fDE3Mzc5MzYwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
       title: 'Luxury Estate',
       location: 'Germantown, TN',
       price: '$850,000',
@@ -22,7 +24,8 @@ export function FeaturedProperties() {
       sqft: '4,200',
     },
     {
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBob3VzZXxlbnwxfHx8fDE3Mzc5MzYwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
+      image: 'https://ap.rdcpix.com/d8b381681f04b4a04221f4c389fb1762l-m3493331835od-w480_h360.webp',
+      // image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBob3VzZXxlbnwxfHx8fDE3Mzc5MzYwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
       title: 'Contemporary Townhouse',
       location: 'Collierville, TN',
       price: '$325,000',
@@ -54,11 +57,11 @@ export function FeaturedProperties() {
                 <ImageWithFallback
                   src={property.image}
                   alt={property.title}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover transition-transform duration-300 hover:scale-110"
                 />
-                <div className="absolute top-4 right-4 bg-[#544444] text-white px-3 py-1 rounded-full font-semibold text-sm">
+                {/* <div className="absolute top-4 right-4 bg-[#544444] text-white px-3 py-1 rounded-full font-semibold text-sm">
                   {property.price}
-                </div>
+                </div> */}
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">
